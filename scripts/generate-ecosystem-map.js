@@ -30,7 +30,7 @@ const { createTxLookup } = require('../src/data/appStatsCore.js');
 
 // Bump after every change to the look, the spacing or the icon style detection
 // (iconStyle in app-og-cards.js), so every image is rendered again.
-const LAYOUT_VERSION = 1;
+const LAYOUT_VERSION = 2;
 
 const siteDir = path.join(__dirname, '..');
 const OUT_DIR = path.join(siteDir, 'static/img/ecosystem-map');
